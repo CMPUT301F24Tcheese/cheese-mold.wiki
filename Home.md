@@ -1,0 +1,19 @@
+Welcome to the cheese-mold wiki!
+
+[Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
+
+# Members
+| CCID          | GitHub Username |
+| ------------- |-----------------|
+| usamanta      | utshasamanta    |
+| nvincent      | nvincent1812015 |
+| hohe          | kevinhh12       |
+| hyin6         | Swordbill       |
+| lzhuo2        | lz22222         |
+| qinan2        | qinan0806       |
+
+# Project Progress
+* **Part 1** 
+  * [Created team.txt](https://github.com/CMPUT301F24Tcheese/cheese-mold/blob/main/doc/team.txt)
+* **Part 2** 
+  * [Product Backlog](https://github.com/orgs/CMPUT301F24Tcheese/projects/1)
