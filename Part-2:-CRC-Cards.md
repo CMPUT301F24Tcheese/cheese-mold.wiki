@@ -33,5 +33,11 @@
 | Responsibilities        | Collaborators | 
 | ------------------------|---------------| 
 | Generate QR code for an event | Event | 
- 
+
+### FirebaseDB
+| Responsibilities        | Collaborators | 
+| ------------------------|---------------| 
+| Store user data | User |
+| Store event data | Event |
+| Store rec center data | RecCentre | 
     
