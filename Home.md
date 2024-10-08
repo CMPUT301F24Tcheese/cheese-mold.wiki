@@ -17,3 +17,4 @@ Welcome to the cheese-mold wiki!
   * [Created team.txt](https://github.com/CMPUT301F24Tcheese/cheese-mold/blob/main/doc/team.txt)
 * **Part 2** 
   * [Product Backlog](https://github.com/orgs/CMPUT301F24Tcheese/projects/1)
+  * [CRC Cards](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Part-2:-CRC-Cards)
