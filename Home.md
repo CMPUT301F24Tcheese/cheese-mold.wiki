@@ -18,3 +18,6 @@ Welcome to the cheese-mold wiki!
 * **Part 2** 
   * [Product Backlog](https://github.com/orgs/CMPUT301F24Tcheese/projects/1)
   * [CRC Cards](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Part-2:-CRC-Cards)
+  * [UI and Storyboard](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/User-Interface-mockup-and-storyboard)
+
+
