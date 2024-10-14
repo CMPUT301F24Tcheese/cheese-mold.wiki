@@ -15,6 +15,15 @@ Mockup:（Downloaded file is of higher resolution）
 
 
 
+
+
+UI Mockup:
+![UI](https://github.com/user-attachments/assets/4bbe64fe-7900-42bc-bbed-c8fdc3cadf5c)
+
+
+
+
+
 Story board:
 ![User Interface](https://github.com/user-attachments/assets/f2ea1bda-b483-412b-9479-290af5530bb4)
 
