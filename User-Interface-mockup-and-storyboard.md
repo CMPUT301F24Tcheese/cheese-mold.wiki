@@ -17,8 +17,19 @@ Mockup:（Downloaded file is of higher resolution）
 
 
 
+
+
+
+
+
+
 UI Mockup:
 ![UI](https://github.com/user-attachments/assets/4bbe64fe-7900-42bc-bbed-c8fdc3cadf5c)
+
+
+
+
+
 
 
 
