@@ -13,5 +13,5 @@ Story board:
 Mockup:
 [UI Mockup.pdf](https://github.com/user-attachments/files/17369381/UI.Mockup.pdf)
 
+![User Interface](https://github.com/user-attachments/assets/f2ea1bda-b483-412b-9479-290af5530bb4)
 
-![Storyboard](./[Storyboard.pdf](https://github.com/user-attachments/files/17369333/Storyboard.pdf))
