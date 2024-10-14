@@ -12,3 +12,6 @@ Story board:
 
 Mockup:
 [UI Mockup.pdf](https://github.com/user-attachments/files/17369381/UI.Mockup.pdf)
+
+
+![Storyboard](./[Storyboard.pdf](https://github.com/user-attachments/files/17369333/Storyboard.pdf))
