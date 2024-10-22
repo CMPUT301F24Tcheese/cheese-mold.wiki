@@ -14,3 +14,5 @@ Oct 21 Meeting
 
 2. Reduce lines of communication to improve efficiency.
 
+3. Start writing test cases as we go 
+
