@@ -4,3 +4,13 @@ Oct 16 Meeting
 2. Have a draft for UIs
 
 >>> Done by Oct 23
+
+Oct 21 Meeting 
+
+1. Split 3 teams based on role
+-Entrant
+-Organizer
+-Admin
+
+2. Reduce lines of communication to improve communication efficiency.
+
