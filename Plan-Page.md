@@ -12,5 +12,5 @@ Oct 21 Meeting
 -Organizer
 -Admin
 
-2. Reduce lines of communication to improve communication efficiency.
+2. Reduce lines of communication to improve efficiency.
 
