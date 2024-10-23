@@ -16,3 +16,12 @@ Oct 21 Meeting
 
 3. Start writing test cases as we go 
 
+4. Put Java classes into files match with their category.
+
+>>> Update: New base is done
+>>> Start working on the new base
+
+Oct 23 Meeting 
+
+
+
