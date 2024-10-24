@@ -23,5 +23,10 @@ Oct 21 Meeting
 
 Oct 23 Meeting 
 
+1. Stick to Users Stories
+
+2. Unit test for methods
+
+3. Unit test for UI.
 
 
