@@ -13,8 +13,8 @@ Welcome to the cheese-mold wiki!
 | qinan2        | qinan0806       |
 
 # Project Progress
-* **Group Discussion**
-  * [Discussion](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Plan-Page)
+  * [Plan & Meeting](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Plan-Page-&-Meeting-Record)
+  * [Task division](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Task-division)
 * **Part 1** 
   * [Created team.txt](https://github.com/CMPUT301F24Tcheese/cheese-mold/blob/main/doc/team.txt)
 * **Part 2** 
