@@ -14,7 +14,7 @@ Welcome to the cheese-mold wiki!
 
 # Project Progress
 * **Group Discussion**
-  * https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Plan-Page
+  * [Discussion](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Plan-Page)
 * **Part 1** 
   * [Created team.txt](https://github.com/CMPUT301F24Tcheese/cheese-mold/blob/main/doc/team.txt)
 * **Part 2** 
