@@ -30,3 +30,8 @@ Oct 23 Meeting
 3. Unit test for UI.
 
 
+Oct 27 Meeting
+
+1. Feedback on what we have.
+
+2. Discuss on how to integrate Firebase data with Local Object
