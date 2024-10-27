@@ -35,3 +35,5 @@ Oct 27 Meeting
 1. Feedback on what we have.
 
 2. Discuss on how to integrate Firebase data with Local Object
+
+3. Ensuring the QR code works fine
