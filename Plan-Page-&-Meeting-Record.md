@@ -58,7 +58,7 @@ Modify issues from event, Work on UML. **To Do by Ling**
 
 Organizer Notification. **To Do by Leo**
 
-Communicate with entrant to implement QR (Navigate to event detail) ***To Do by HaoYan*
+Communicate with entrant to implement QR (Navigate to event detail) **To Do by HaoYan**
 
 
 Group Discussion:
