@@ -50,5 +50,5 @@ Modify issues from event, Work on UML. **To Do by Ling**
 Organizer Notification. **To Do by Leo**
 
 Group Discussion:
-1. 
-2.
+1. Write UI test
+2. Write Unit test
