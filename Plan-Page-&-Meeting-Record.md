@@ -40,19 +40,26 @@ Oct 27 Meeting
 ****
 Oct 30 Meeting
 
-Done:
+**Done:**
 
-Join and Unjoin, geolocation warning before joining -** Done by Kevin**
+Join and Unjoin, geolocation warning before joining - **Done by Kevin**
 
 Upload and update poster, Limit the num of entrant, create and manage facility - **Done by Ling**
 
-To Do:
+Create and update QR code - **Done by HaoYan**
+
+
+
+**To Do:**
 
 Display notification to the phone when a different user is selected (do not display the winning user). **To Do by Kevin**
 
 Modify issues from event, Work on UML. **To Do by Ling**
 
 Organizer Notification. **To Do by Leo**
+
+Communicate with entrant to implement QR (Navigate to event detail) ***To Do by HaoYan*
+
 
 Group Discussion:
 1. Write UI test
