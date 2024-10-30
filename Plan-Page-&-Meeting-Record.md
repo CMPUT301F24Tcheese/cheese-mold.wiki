@@ -47,7 +47,7 @@ Upload and update poster, Limit the num of entrant, create and manage facility -
 To Do:
 Display notification to the phone when a different user is selected (do not display the winning user). **To Do by Kevin**
 Modify issues from event, Work on UML. **To Do by Ling**
-
+****
 Group Discussion:
 1. 
 2.
