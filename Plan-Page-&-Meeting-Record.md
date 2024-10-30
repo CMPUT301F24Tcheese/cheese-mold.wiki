@@ -4,7 +4,7 @@ Oct 16 Meeting
 2. Have a draft for UIs
 
 >>> Done by Oct 23
-
+****
 Oct 21 Meeting 
 
 1. Split 3 teams based on role
@@ -20,7 +20,7 @@ Oct 21 Meeting
 
 >>> Update: New base is done
 >>> Start working on the new base
-
+****
 Oct 23 Meeting 
 
 1. Stick to Users Stories
@@ -29,7 +29,7 @@ Oct 23 Meeting
 
 3. Unit test for UI.
 
-
+****
 Oct 27 Meeting
 
 1. Feedback on what we have.
@@ -37,17 +37,17 @@ Oct 27 Meeting
 2. Discuss on how to integrate Firebase data with Local Object
 
 3. Ensuring the QR code works fine
-
+****
 Oct 30 Meeting
 
 Done:
 Join and Unjoin, geolocation warning before joining -** Done by Kevin**
 Upload and update poster, Limit the num of entrant, create and manage facility - **Done by Ling**
-****
+
 To Do:
 Display notification to the phone when a different user is selected (do not display the winning user). **To Do by Kevin**
 Modify issues from event, Work on UML. **To Do by Ling**
-****
+
 Group Discussion:
 1. 
 2.
