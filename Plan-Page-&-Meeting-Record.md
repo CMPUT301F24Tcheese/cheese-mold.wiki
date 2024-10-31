@@ -65,4 +65,6 @@ Communicate with entrant to implement QR (Navigate to event detail) **To Do by H
 1. Write UI test
 2. Write Unit test
 3. UML
+4. Make confirm list and cancel list on Event class and firebase
+
 
