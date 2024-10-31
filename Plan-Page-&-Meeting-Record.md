@@ -64,3 +64,5 @@ Communicate with entrant to implement QR (Navigate to event detail) **To Do by H
 **Group Discussion:**
 1. Write UI test
 2. Write Unit test
+3. UML
+
