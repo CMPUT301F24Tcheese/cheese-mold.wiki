@@ -61,6 +61,6 @@ Organizer Notification. **To Do by Leo**
 Communicate with entrant to implement QR (Navigate to event detail) **To Do by HaoYan**
 
 
-Group Discussion:
+**Group Discussion:**
 1. Write UI test
 2. Write Unit test
