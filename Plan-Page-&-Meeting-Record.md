@@ -1,3 +1,5 @@
+This Page is managed by CCID:hohe, Name: Kevin Ho He
+
 Oct 16 Meeting
 
 1. Finish 10 user stories 
@@ -66,5 +68,20 @@ Communicate with entrant to implement QR (Navigate to event detail) **To Do by H
 2. Write Unit test
 3. UML
 4. Make confirm list and cancel list on Event class and firebase
+
+****
+Nov 3 Meeting
+
+Progress:
+1. The UI has been modified.
+2. Admin is up and running.
+3. QR works fine (Big Step).
+4. Organizer and Entrant are integrated.
+
+To Do:
+1. finish 3 User Stories to meet the requirement.
+2. UML.
+4. Test Cases.
+
 
 
