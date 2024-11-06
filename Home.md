@@ -12,6 +12,13 @@ Welcome to the cheese-mold wiki!
 | lzhuo2        | lz22222         |
 | qinan2        | qinan0806       |
 
+# Lab Meetings
+* [Lab Meeting 1](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Lab-Meeting-1:-October-2,-2024)
+* [Lab Meeting 2](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Lab-Meeting-2:-October-9,-2024)
+* [Lab Meeting 3](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Lab-Meeting-3:-October-16,-2024)
+* [Lab Meeting 4](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Lab-Meeting-4:-October-23,-2024)
+* [Lab Meeting 5](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Lab-Meeting-5:-30-October,-2024)
+
 # Project Progress
   * [Plan & Meeting](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Plan-Page-&-Meeting-Record)
   * [Task division](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Task-division)
