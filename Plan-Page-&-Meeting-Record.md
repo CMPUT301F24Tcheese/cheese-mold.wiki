@@ -83,5 +83,10 @@ To Do:
 2. UML.
 4. Test Cases.
 
+****
+Nov 6 Meeting
+
+**Done:**
 
 
+**To Do:**
