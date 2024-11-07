@@ -21,10 +21,10 @@ Welcome to the cheese-mold wiki!
 
 # Project Progress
   * [Meeting Record（Sprint Planning）](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Meeting-Record%EF%BC%88Sprint-Planning%EF%BC%89)
+  * [Task division](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Task-division)
 * **Part 1** 
   * [Created team.txt](https://github.com/CMPUT301F24Tcheese/cheese-mold/blob/main/doc/team.txt)
 * **Part 2** 
-  * [Task division](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Task-division)
   * [Product Backlog](https://github.com/orgs/CMPUT301F24Tcheese/projects/1)
   * [CRC Cards](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Part-2:-CRC-Cards)
   * [UI and Storyboard](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/User-Interface-mockup-and-storyboard)
