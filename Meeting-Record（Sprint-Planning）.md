@@ -7,12 +7,12 @@
 
 
 
-Lab Meeting 1: October 2, 2024
-Attendance：All
-Takeaways：	
-•	Met our group TA
-•	Discussed about project part 2
-•	Talked about how we could distribute the work for part 2
+Lab Meeting 1: October 2, 2024 
+Attendance：All 
+Takeaways： 
+•	Met our group TA 
+•	Discussed about project part 2 
+•	Talked about how we could distribute the work for part 2 
 
 ****
 Oct 16 Meeting
