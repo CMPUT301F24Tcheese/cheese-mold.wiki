@@ -30,4 +30,4 @@ Welcome to the cheese-mold wiki!
   * [UI and Storyboard](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/User-Interface-mockup-and-storyboard)
 * **Part 3**
   * [Updated UI and Storyboard](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/UI-and-Storyboard%EF%BC%88Part3%EF%BC%89)
-
+  * [UML](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/UML%EF%BC%88part3%EF%BC%89)
