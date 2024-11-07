@@ -50,7 +50,9 @@ Upload and update poster, Limit the num of entrant, create and manage facility -
 
 Create and update QR code - **Done by HaoYan**
 
+Entrant sign up, create profile, update profile - **Done by Utsha**
 
+Identified by device, sign up - **Done by Noah**
 
 **To Do:**
 
@@ -62,6 +64,9 @@ Organizer Notification. **To Do by Leo**
 
 Communicate with entrant to implement QR (Navigate to event detail) **To Do by HaoYan**
 
+Admin user stories  **To Do by Noah**
+
+Entrant user stories **To Do by Utsha**
 
 **Group Discussion:**
 1. Write UI test
@@ -86,8 +91,6 @@ To Do:
 ****
 Nov 6 Meeting
 
-Nov 6 Meeting
-
 **What has been done:**
 1. The Organizer UML.(Leo, Ling, Haoyan)
 2. 23 User Stories. (All members)
@@ -98,4 +101,7 @@ Nov 6 Meeting
 2. The UI and unit tests for all groups.(All members)
 3. Make sure the program works perfectly. (All members)
 
-
+**Group Discussion:**
+1. Write UI test
+2. Write Unit test
+3. UML
