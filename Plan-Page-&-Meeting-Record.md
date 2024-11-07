@@ -87,6 +87,9 @@ To Do:
 Nov 6 Meeting
 
 **Done:**
-
+Add some button for event, update some logic for event, create UML **To Do by Ling**
 
 **To Do:**
+Testing, add UI test, add unit test **Done by Ling**
+
+
