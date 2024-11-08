@@ -73,4 +73,7 @@ We noticed randomly assigning user stories to each other led to a lot of collisi
 * Entrants do receive notification messages but not the actual android notification. They have to click on the notification button in app to see them. Need to work on android notifications
 * Tried generating javadocs again and again but kept giving error. Did not find a fix yet. Talked to TA and TA said if the code is commented nicely, that will be a substitute for now.
 
- 
+### Current System Status
+* Organizers can now send notification to the people on waiting list
+* There is still no lottery system, so notification for confirmed and cancelled is still not here
+* Organizers can see their event QR code in their event details page
