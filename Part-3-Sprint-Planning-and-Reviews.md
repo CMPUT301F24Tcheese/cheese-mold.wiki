@@ -31,7 +31,7 @@
 ## Planning and Meeting
 
 ### Planning and task assigned
-We noticed randomly assigning user stories to each other led to a lot of collisions since a lot of stories were related to each other. To reduce this collision between each other and to reduce lines of communication between us, we decided to split the group into three sub-teams.
+We noticed randomly assigning user stories to each other led to a lot of collisions since a lot of stories were related to each other. To reduce this collision between each other and to reduce lines of communication between us, we decided to split the group into three sub-teams. The sub-teams were free to pick the user-stories they wanted to implement based on which ones should be done first.
 * Utsha and Kevin: Work on entrant stories
 * Haoyan, Ling and Qinan: Work on organizer stories
 * Noah: Work on administrator stories
@@ -53,3 +53,24 @@ We noticed randomly assigning user stories to each other led to a lot of collisi
 * Users can join events by scanning QR code with geolocation warning
 * Users can see the events that they joined and click on it for more details
 * Organizers have all the entrant functionality plus the organizer functionality without the notification and lottery
+
+# Sprint 3: October 30 - November 7
+## Planning and Meeting
+* We were still following our previous plan of working as sub-teams
+* Utsha and Kevin: Update the UI and work on entrants receiving notification
+* Ling, Haoyan, Qinan: Update the organizer UI, work on organizer sending notification
+* Noah: Work on administrator browsing events, users, pictures
+* All: Work on the UML diagram and write test cases
+
+## Sprint Review
+
+### Work completed and what went well
+* We finished most of the work that we planned on doing (23 user stories)
+* Wrote decent amount of test cases for UI and objects
+* Finished UML diagram for halfway-checkpoint
+
+### Work not completed
+* Entrants do receive notification messages but not the actual android notification. They have to click on the notification button in app to see them. Need to work on android notifications
+* Tried generating javadocs again and again but kept giving error. Did not find a fix yet. Talked to TA and TA said if the code is commented nicely, that will be a substitute for now.
+
+ 
