@@ -36,6 +36,6 @@ UI Mockup:
 
 
 Story board:
-![User Interface](https://github.com/user-attachments/assets/4be33ce0-2fc8-4d21-b7d6-0b418e77345e)
+![User Interface](https://github.com/user-attachments/assets/f2ea1bda-b483-412b-9479-290af5530bb4)
 
 
