@@ -26,3 +26,30 @@
 * Users can create an account
 * Depending on the role, the app will open activity specific to that role and allow role specific functions 
 
+# Sprint 2: October 23-30
+
+## Planning and Meeting
+
+### Planning and task assigned
+We noticed randomly assigning user stories to each other led to a lot of collisions since a lot of stories were related to each other. To reduce this collision between each other and to reduce lines of communication between us, we decided to split the group into three sub-teams.
+* Utsha and Kevin: Work on entrant stories
+* Haoyan, Ling and Qinan: Work on organizer stories
+* Noah: Work on administrator stories
+
+## Sprint Review
+### What went well and work completed 
+* We were working much more efficiently since the collision between related stories were resolved
+* QR code scanner works
+* UI is much more consistent with the storyboard
+* Users can join and unjoin event
+* Organizers cannot create event without facility
+
+### Work not complete
+* We were lacking behind on writing test cases.
+* Our code was properly documented but we were having trouble generating javadocs
+* Organizers do not have access to the QR code
+
+### Current system status
+* Users can join events by scanning QR code with geolocation warning
+* Users can see the events that they joined and click on it for more details
+* Organizers have all the entrant functionality plus the organizer functionality without the notification and lottery
