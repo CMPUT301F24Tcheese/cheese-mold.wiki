@@ -15,12 +15,14 @@ The website for design: https://www.figma.com/proto/oOR3rinSlDPw9OsKAI2sxY/User-
 Story board:（Downloaded file is of higher resolution）[User Interface.pdf](https://github.com/user-attachments/files/17682604/User.Interface.pdf)
 
 
-Mockup:（Downloaded file is of higher resolution） [UI Mockup.pdf](https://github.com/user-attachments/files/17682605/UI.Mockup.pdf)
+Mockup:（Downloaded file is of higher resolution） [UI Mockup(1).pdf](https://github.com/user-attachments/files/17683137/UI.Mockup.1.pdf)
+
 
 
 
 UI MockUp
-![Weixin Image_20241108104921](https://github.com/user-attachments/assets/2a45a45f-5fe0-4e5a-9a89-151f475f73d6)
+![80f627171ac38f92e8d120f130af569](https://github.com/user-attachments/assets/20fa22fa-4df0-4556-8b38-9435cbb6a1e9)
+
 
 
 
