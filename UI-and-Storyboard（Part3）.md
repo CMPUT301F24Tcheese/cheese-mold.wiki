@@ -8,6 +8,8 @@ CCID: lzhuo2
 
 CCID: qinan2
 
+CCID: nvincent
+
 The website for design: https://www.figma.com/proto/oOR3rinSlDPw9OsKAI2sxY/User-Interface?node-id=0-1&t=JrwecH09XH9cbprW-1
 
 Story board:（Downloaded file is of higher resolution）[User Interface.pdf](https://github.com/user-attachments/files/17682604/User.Interface.pdf)
