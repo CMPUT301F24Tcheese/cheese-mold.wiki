@@ -5,7 +5,7 @@
 ### User stories and task assigned
 * Utsha : US 01.02.01, US 01.02.02, US 01.03.01, US 01.03.02, US 01.03.03
 * Kevin : US 01.01.01, US 01.01.02
-* Ling : US 02.01.03, 02.04.01, 02.04.02
+* Ling : US 02.01.03, US 02.04.01, US 02.04.02, US 02.03.01
 * Noah : US 01.02.01, US 01.02.02, US 01.07.01
 * Haoyan : US 02.01.01, US 02.01.02
 * Qinan : Responsibility to start working on the UI so that other people can use those
