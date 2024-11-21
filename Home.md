@@ -35,4 +35,5 @@ Welcome to the cheese-mold wiki!
   * [UML](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/UML%EF%BC%88part3%EF%BC%89)
   * [Sprint Planning and Reviews](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Part-3-Sprint-Planning-and-Reviews)
 * **Part 4**
+  * [Sprint Planning and Reviews](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/_new?wiki%5Bname%5D=_Sidebar)
  
