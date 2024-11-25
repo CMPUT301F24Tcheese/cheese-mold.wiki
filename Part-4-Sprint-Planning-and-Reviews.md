@@ -4,7 +4,7 @@
 * Utsha : 
 * Kevin : US 01.04.02, US 01.05.01, US 01.04.01
 * Ling :  US 02.02.01, US 02.06.02, US 02.06.01
-* Noah : Finished
+* Noah: Finished
 * Haoyan : US 02.05.02, US 02.02.02, US 02.02.03
 * Qinan : US 2.06.03, US 02.06.04, US 02.05.03, US 02.05.01
 
@@ -12,7 +12,7 @@
 ### Work Completed
 * Project Part 3 Completed
 * Administrator is up and running
-* Notification system has been revised and able to show a pop up bar
+* The notification system has been revised and is able to show a pop-up bar
 
 ### Work not completed
 * Lottery draw
@@ -21,8 +21,12 @@
 
 ### Current system status
 * User can join and unjoin event
-* Organizer can create facility and events and join, unjoin events.
+* Organizers can create facilities and events and join, or unjoin events.
 * All required administrator features are completed.
+
+Update Nov 24
+*Lottery system completed
+*At least 90% of user stories are done.
 
 
 
