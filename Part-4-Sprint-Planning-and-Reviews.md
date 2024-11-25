@@ -28,5 +28,5 @@ Update Nov 24
 * Lottery system completed
 * At least 90% of user stories are done.
 
-
+# Sprint 2: Nov 27 ~ Nov 4
 
