@@ -25,8 +25,8 @@
 * All required administrator features are completed.
 
 Update Nov 24
-*Lottery system completed
-*At least 90% of user stories are done.
+* Lottery system completed
+* At least 90% of user stories are done.
 
 
 
