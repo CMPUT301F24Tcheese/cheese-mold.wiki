@@ -29,4 +29,16 @@ Update Nov 24
 * At least 90% of user stories are done.
 
 # Sprint 2: Nov 27 ~ Nov 4
+## Sprint Review
+### Work Completed
+* Lottery System
+* Location service
+* 44/45 US completed
 
+### Work not completed
+* Bugs check
+* UML
+* Address issues from feedback (Part 3)
+
+### Current system status
+* All required functionalities are running.
