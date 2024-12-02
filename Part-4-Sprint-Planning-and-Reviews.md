@@ -49,6 +49,5 @@ Update Nov 24
 * Prepare accounts, events, facilities, etc, for Firestore.
 * Last check before submission.
 
-****DONE!!!!!
-
+****
 
