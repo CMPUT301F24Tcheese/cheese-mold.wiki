@@ -1,7 +1,7 @@
 # Sprint 1: Nov 20 ~ Nov 27
 
 ### User stories and task assigned
-* Utsha : 
+* Utsha : US 02.02.02
 * Kevin : US 01.04.02, US 01.05.01, US 01.04.01
 * Ling :  US 02.02.01, US 02.06.02, US 02.06.01
 * Noah: Finished
@@ -42,3 +42,13 @@ Update Nov 24
 
 ### Current system status
 * All required functionalities are running.
+
+### Update Dec 2
+* Demo practice
+* Create a scenario for the presentation
+* Prepare accounts, events, facilities, etc, for Firestore.
+* Last check before submission.
+
+****DONE!!!!!
+
+
