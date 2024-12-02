@@ -19,7 +19,7 @@ Welcome to the cheese-mold wiki!
 * [Lab Meeting 4](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Lab-Meeting-4:-October-23,-2024)
 * [Lab Meeting 5](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Lab-Meeting-5:-30-October,-2024)
 * [Lab Meeting 6](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Lab-Meeting-6:-November-6,-2024)
-* [Lab Meeting 7](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Lab-Meeting-6:-November-6,-2024)
+* [Lab Meeting 7](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Lab-Meeting-7)
 
 # Project Progress
   * [Meeting Record（Sprint Planning）](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Meeting-Record%EF%BC%88Sprint-Planning%EF%BC%89)
