@@ -38,4 +38,5 @@ Welcome to the cheese-mold wiki!
 * **Part 4**
   * [Sprint Planning and Reviews](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Part-4-Sprint-Planning-and-Reviews)
   * [Backlog](https://github.com/orgs/CMPUT301F24Tcheese/projects/1)
+  * [Final UI Mockup and Storyboard](https://github.com/CMPUT301F24Tcheese/cheese-mold/wiki/Final-UI-mockup-and-storyboard)
  
